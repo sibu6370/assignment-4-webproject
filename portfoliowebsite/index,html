@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>siba prasad sahu - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>siba prasad sahu</h1>
+    <p>Web Developer | Designer | Programmer</p>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hi! I'm Siba Prasad Sahu, a passionate programmer with a focus on Java, Python, and web development.
+      I enjoy building interactive and functional applications, and I'm always looking to improve my skills....</p>
+  </section>
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>assignment</h2>
+    <div>
+      <h3>assignment 1</h3>
+      <p>create a personal Portfolio website...</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h4>Contact</h4>
+    <p>Email: sibaprasadsahu410@gmail.com</p>
+</section>
+<section id="linkedin">
+    <h2>linkedin</h2>
+    <p>publicurl: www.linkedin.com/in/siba-prasad-sahu-5a9106298</p>
+</section>
+<section id="github">
+    <h2>github</h2>
+    <p>publicurl: https://github.com/users/sibaprasadsahu410-cpu/projects/1</p>
+</section>
+
+
+  <footer>
+    <p>© 2025 Your Name</p>
+  </footer>
+</body>
+</html>

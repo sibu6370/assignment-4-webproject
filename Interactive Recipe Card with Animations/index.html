@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Recipe Card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="recipe-card">
+    <h1 class="title">🍫 Chocolate Cake</h1>
+    <img src="cake.jpg" alt="Chocolate Cake" class="recipe-image">
+
+    <p class="details">⏱ Prep Time: 45 mins | 🍽 Serves: 6</p>
+
+    <!-- Ingredients -->
+    <button class="toggle-btn" onclick="toggleSection('ingredients')">Show Ingredients</button>
+    <ul id="ingredients" class="hidden section">
+      <li>2 cups flour</li>
+      <li>1 cup sugar</li>
+      <li>1/2 cup cocoa powder</li>
+      <li>2 eggs</li>
+      <li>1 tsp baking powder</li>
+      <li>1/2 cup milk</li>
+    </ul>
+
+    <!-- Steps -->
+    <button class="toggle-btn" onclick="toggleSection('steps')">Show Steps</button>
+    <ol id="steps" class="hidden section">
+      <li>Preheat the oven to 180°C (350°F).</li>
+      <li>Mix dry ingredients together.</li>
+      <li>Add eggs and milk, then stir well.</li>
+      <li>Pour into a greased baking tin.</li>
+      <li>Bake for 30 minutes.</li>
+      <li>Let it cool and enjoy!</li>
+    </ol>
+
+    <!-- Cooking Progress -->
+    <div class="progress-container">
+      <div id="progress-bar"></div>
+    </div>
+
+    <button id="startBtn" onclick="startCooking()">Start Cooking</button>
+    <button id="nextBtn" onclick="nextStep()" disabled>Next Step</button>
+
+    <!-- Timer -->
+    <p id="timer"></p>
+
+    <!-- Print Recipe -->
+    <button onclick="window.print()">🖨 Print Recipe</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

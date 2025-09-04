@@ -1,0 +1,99 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.recipe-card {
+  background: #3bd695;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  max-width: 400px;
+  text-align: center;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.title {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.recipe-image {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.details {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.toggle-btn, #startBtn, #nextBtn {
+  background: #ff6f61;
+  border: none;
+  color: #fff;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.toggle-btn:hover, #startBtn:hover, #nextBtn:hover {
+  background: #e65c50;
+}
+
+.section {
+  margin: 10px 0;
+  text-align: left;
+  transition: max-height 0.5s ease;
+}
+
+.hidden {
+  display: none;
+}
+
+.section li {
+  margin: 5px 0;
+  transition: color 0.3s ease;
+}
+
+.section li:hover {
+  color: #ff6f61;
+}
+
+/* Progress Bar */
+.progress-container {
+  width: 100%;
+  background: #ddd;
+  height: 10px;
+  border-radius: 6px;
+  margin: 15px 0;
+}
+
+#progress-bar {
+  height: 10px;
+  width: 0%;
+  background: #ff6f61;
+  border-radius: 6px;
+  transition: width 0.5s ease;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .recipe-card {
+    width:90%;
+  }

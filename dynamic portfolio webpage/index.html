@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Editkaro.in Portfolio</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background: #7972c0;
+        color: white;
+    }
+    header {
+        text-align: center;
+        padding: 30px;
+    }
+    header h1 {
+        font-size: 2.5rem;
+        color: #ff4d4d;
+    }
+    .filter-buttons {
+        text-align: center;
+        margin: 20px 0;
+    }
+    .filter-buttons button {
+        background: transparent;
+        border: 2px solid #ff4d4d;
+        color: #ff4d4d;
+        padding: 10px 20px;
+        margin: 5px;
+        border-radius: 25px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+    .filter-buttons button:hover {
+        background: #ff4d4d;
+        color: white;
+    }
+    .portfolio {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 20px;
+        padding: 20px;
+    }
+    .item {
+        position: relative;
+        overflow: hidden;
+        border-radius: 15px;
+        background: #1a1a1a;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+        transition: transform 0.3s ease;
+    }
+    .item:hover {
+        transform: scale(1.05);
+    }
+    .item video {
+        width: 100%;
+        display: block;
+        border-radius: 15px;
+    }
+    .caption {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        padding: 15px;
+        background: rgba(0,0,0,0.7);
+        text-align: center;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Editkaro.in Portfolio</h1>
+    <p>Showcasing our best work in video editing and creative media</p>
+</header>
+
+<div class="filter-buttons">
+    <button onclick="filterVideos('all')">All</button>
+    <button onclick="filterVideos('short')">Short-form</button>
+    <button onclick="filterVideos('long')">Long-form</button>
+    <button onclick="filterVideos('gaming')">Gaming</button>
+    <button onclick="filterVideos('ads')">Ads</button>
+</div>
+
+<div class="portfolio" id="portfolio">
+    <div class="item short">
+        <video src="sample1.mp4" controls></video>
+        <div class="caption">Short-form Video</div>
+    </div>
+    <div class="item long">
+        <video src="sample2.mp4" controls></video>
+        <div class="caption">Long-form Video</div>
+    </div>
+    <div class="item gaming">
+        <video src="sample3.mp4" controls></video>
+        <div class="caption">Gaming Edit</div>
+    </div>
+    <div class="item ads">
+        <video src="sample4.mp4" controls></video>
+        <div class="caption">E-commerce Ad</div>
+    </div>
+</div>
+
+<script>
+    function filterVideos(category) {
+        let items = document.querySelectorAll('.item');
+        items.forEach(item => {
+            if (category === 'all' || item.classList.contains(category)) {
+                item.style.display = 'block';
+            } else {
+                item.style.display = 'none';
+            }
+        });
+    }
+</script>
+
+</body>
+</html>
